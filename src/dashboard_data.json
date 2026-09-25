@@ -1,0 +1,2533 @@
+{
+  "symbols": [
+    "AAPL",
+    "TSLA",
+    "MSFT",
+    "GOOGL",
+    "AMZN"
+  ],
+  "data": {
+    "AAPL": {
+      "symbol": "AAPL",
+      "company": "Apple Inc",
+      "overall_compound": 0.2295,
+      "verdict": "Bullish",
+      "total_articles": 69,
+      "chart_days": 30,
+      "stock_summary": {
+        "latest_close": 828.0,
+        "change": 19.16,
+        "change_pct": 2.37,
+        "high_90d": 830.34,
+        "low_90d": 665.69
+      },
+      "timeline": [
+        {
+          "date": "2026-05-11",
+          "compound": -0.6333,
+          "positive": 0.0,
+          "negative": 0.0957,
+          "neutral": 0.9043,
+          "close": 739.51
+        },
+        {
+          "date": "2026-05-12",
+          "compound": -0.5278,
+          "positive": 0.0119,
+          "negative": 0.0763,
+          "neutral": 0.9118,
+          "close": 736.86
+        },
+        {
+          "date": "2026-05-13",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 724.08
+        },
+        {
+          "date": "2026-05-14",
+          "compound": 0.475,
+          "positive": 0.0857,
+          "negative": 0.0,
+          "neutral": 0.9143,
+          "close": 718.3
+        },
+        {
+          "date": "2026-05-15",
+          "compound": 0.38,
+          "positive": 0.0661,
+          "negative": 0.0,
+          "neutral": 0.9339,
+          "close": 714.55
+        },
+        {
+          "date": "2026-05-18",
+          "compound": 0.475,
+          "positive": 0.0417,
+          "negative": 0.0,
+          "neutral": 0.9583,
+          "close": 697.64
+        },
+        {
+          "date": "2026-05-19",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 685.69
+        },
+        {
+          "date": "2026-05-20",
+          "compound": 0.6333,
+          "positive": 0.0972,
+          "negative": 0.0,
+          "neutral": 0.9028,
+          "close": 696.86
+        },
+        {
+          "date": "2026-05-21",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 700.33
+        },
+        {
+          "date": "2026-05-22",
+          "compound": 0.95,
+          "positive": 0.1365,
+          "negative": 0.0,
+          "neutral": 0.8635,
+          "close": 714.88
+        },
+        {
+          "date": "2026-05-25",
+          "compound": -0.7125,
+          "positive": 0.0,
+          "negative": 0.0908,
+          "neutral": 0.9092,
+          "close": 738.88
+        },
+        {
+          "date": "2026-05-26",
+          "compound": 0.475,
+          "positive": 0.0769,
+          "negative": 0.0,
+          "neutral": 0.9231,
+          "close": 741.31
+        },
+        {
+          "date": "2026-05-27",
+          "compound": -0.2375,
+          "positive": 0.0417,
+          "negative": 0.0526,
+          "neutral": 0.9058,
+          "close": 732.21
+        },
+        {
+          "date": "2026-05-28",
+          "compound": 0.95,
+          "positive": 0.1256,
+          "negative": 0.0,
+          "neutral": 0.8744,
+          "close": 739.0
+        },
+        {
+          "date": "2026-05-29",
+          "compound": 0.95,
+          "positive": 0.0714,
+          "negative": 0.0,
+          "neutral": 0.9286,
+          "close": 747.27
+        },
+        {
+          "date": "2026-06-01",
+          "compound": 0.7125,
+          "positive": 0.1305,
+          "negative": 0.0,
+          "neutral": 0.8695,
+          "close": 744.02
+        },
+        {
+          "date": "2026-06-02",
+          "compound": 0.95,
+          "positive": 0.1333,
+          "negative": 0.0,
+          "neutral": 0.8667,
+          "close": 758.17
+        },
+        {
+          "date": "2026-06-03",
+          "compound": 0.3167,
+          "positive": 0.0256,
+          "negative": 0.0,
+          "neutral": 0.9744,
+          "close": 777.18
+        },
+        {
+          "date": "2026-06-04",
+          "compound": 0.95,
+          "positive": 0.1603,
+          "negative": 0.0,
+          "neutral": 0.8397,
+          "close": 783.24
+        },
+        {
+          "date": "2026-06-05",
+          "compound": 0.95,
+          "positive": 0.1292,
+          "negative": 0.0,
+          "neutral": 0.8708,
+          "close": 808.84
+        },
+        {
+          "date": "2026-06-08",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 828.0
+        }
+      ],
+      "correlation": {
+        "same_day": {
+          "r": 0.331,
+          "p_value": 0.1541,
+          "r_squared": 0.1095,
+          "significant": false,
+          "strength": "Moderate",
+          "direction": "Positive",
+          "interpretation": "Moderate positive correlation between sentiment and same-day price change (not statistically significant, p=0.1541)."
+        },
+        "next_day": {
+          "r": 0.415,
+          "p_value": 0.0688,
+          "r_squared": 0.1722,
+          "significant": false,
+          "strength": "Moderate",
+          "direction": "Positive",
+          "interpretation": "Moderate positive correlation between sentiment and next-day price change (not statistically significant, p=0.0688)."
+        }
+      },
+      "ml": {
+        "n_samples": 91,
+        "best_model": "Logistic Regression",
+        "lr": {
+          "cv_accuracy": 0.5596,
+          "cv_std": 0.0818,
+          "cv_scores": [
+            0.6316,
+            0.5556,
+            0.6667,
+            0.4444,
+            0.5
+          ],
+          "next_day_pred": "\ud83d\udcc8 Up",
+          "next_day_prob": 55.6
+        },
+        "rf": {
+          "cv_accuracy": 0.5392,
+          "cv_std": 0.048,
+          "cv_scores": [
+            0.4737,
+            0.5556,
+            0.6111,
+            0.5,
+            0.5556
+          ],
+          "next_day_pred": "\ud83d\udcc9 Down",
+          "next_day_prob": 68.5
+        },
+        "feature_importance": {
+          "compound": 0.0841,
+          "positive": 0.1143,
+          "negative": 0.1245,
+          "neutral": 0.1723,
+          "change_pct": 0.5048
+        },
+        "prediction_history": [
+          {
+            "date": "2023-10-11",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-18",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-20",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-26",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-31",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-01",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-02",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-07",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-16",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-22",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-28",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-07",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-08",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-14",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-25",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-26",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-01",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-02",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-04",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-09",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-11",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-24",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-02-12",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-02-13",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-03-05",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-05-06",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-05-09",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-06-21",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-09-06",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-11-01",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          }
+        ]
+      },
+      "recent_articles": [
+        {
+          "title": "Apple Inc in the news: what analysts are watching",
+          "date": "2026-06-08",
+          "source": "Investing.com",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc reports record revenue growth for the quarter",
+          "date": "2026-06-05",
+          "source": "Seeking Alpha",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Analysts raise price target on Apple Inc citing strong demand",
+          "date": "2026-06-05",
+          "source": "Seeking Alpha",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc beats profit estimates, momentum builds",
+          "date": "2026-06-05",
+          "source": "MarketWatch",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc reports record revenue growth for the quarter",
+          "date": "2026-06-05",
+          "source": "Barron's",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc stock rallies on upbeat outlook from management",
+          "date": "2026-06-04",
+          "source": "Reuters",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc announces major partnership, shares climb",
+          "date": "2026-06-04",
+          "source": "Barron's",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc beats profit estimates, momentum builds",
+          "date": "2026-06-03",
+          "source": "CNBC",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc unveils new product line, investors cheer the announcement",
+          "date": "2026-06-03",
+          "source": "CNBC",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Apple Inc unveils new product line, investors cheer the announcement",
+          "date": "2026-06-03",
+          "source": "Yahoo Finance",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        }
+      ]
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "company": "Tesla Inc",
+      "overall_compound": -0.0208,
+      "verdict": "Neutral",
+      "total_articles": 61,
+      "chart_days": 30,
+      "stock_summary": {
+        "latest_close": 353.73,
+        "change": 2.37,
+        "change_pct": 0.67,
+        "high_90d": 415.1,
+        "low_90d": 318.78
+      },
+      "timeline": [
+        {
+          "date": "2026-05-11",
+          "compound": -0.3167,
+          "positive": 0.0,
+          "negative": 0.0222,
+          "neutral": 0.9778,
+          "close": 354.13
+        },
+        {
+          "date": "2026-05-12",
+          "compound": -0.1056,
+          "positive": 0.0479,
+          "negative": 0.0957,
+          "neutral": 0.8564,
+          "close": 336.25
+        },
+        {
+          "date": "2026-05-13",
+          "compound": 0.95,
+          "positive": 0.1667,
+          "negative": 0.0,
+          "neutral": 0.8333,
+          "close": 337.27
+        },
+        {
+          "date": "2026-05-14",
+          "compound": 0.475,
+          "positive": 0.0417,
+          "negative": 0.0,
+          "neutral": 0.9583,
+          "close": 325.45
+        },
+        {
+          "date": "2026-05-15",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 330.64
+        },
+        {
+          "date": "2026-05-18",
+          "compound": 0.76,
+          "positive": 0.0962,
+          "negative": 0.0,
+          "neutral": 0.9038,
+          "close": 323.16
+        },
+        {
+          "date": "2026-05-19",
+          "compound": -0.475,
+          "positive": 0.0,
+          "negative": 0.069,
+          "neutral": 0.931,
+          "close": 320.66
+        },
+        {
+          "date": "2026-05-20",
+          "compound": 0.0,
+          "positive": 0.0833,
+          "negative": 0.0385,
+          "neutral": 0.8782,
+          "close": 319.61
+        },
+        {
+          "date": "2026-05-21",
+          "compound": 0.95,
+          "positive": 0.1339,
+          "negative": 0.0,
+          "neutral": 0.8661,
+          "close": 319.17
+        },
+        {
+          "date": "2026-05-22",
+          "compound": -0.475,
+          "positive": 0.0357,
+          "negative": 0.0883,
+          "neutral": 0.876,
+          "close": 327.03
+        },
+        {
+          "date": "2026-05-25",
+          "compound": -0.95,
+          "positive": 0.0,
+          "negative": 0.1397,
+          "neutral": 0.8603,
+          "close": 326.53
+        },
+        {
+          "date": "2026-05-26",
+          "compound": -0.95,
+          "positive": 0.0,
+          "negative": 0.1369,
+          "neutral": 0.8631,
+          "close": 336.57
+        },
+        {
+          "date": "2026-05-27",
+          "compound": 0.475,
+          "positive": 0.0769,
+          "negative": 0.0,
+          "neutral": 0.9231,
+          "close": 341.75
+        },
+        {
+          "date": "2026-05-28",
+          "compound": 0.6333,
+          "positive": 0.1068,
+          "negative": 0.0,
+          "neutral": 0.8932,
+          "close": 343.87
+        },
+        {
+          "date": "2026-05-29",
+          "compound": -0.3167,
+          "positive": 0.0238,
+          "negative": 0.0989,
+          "neutral": 0.8773,
+          "close": 339.91
+        },
+        {
+          "date": "2026-06-01",
+          "compound": -0.475,
+          "positive": 0.0,
+          "negative": 0.0625,
+          "neutral": 0.9375,
+          "close": 341.33
+        },
+        {
+          "date": "2026-06-02",
+          "compound": 0.95,
+          "positive": 0.1714,
+          "negative": 0.0,
+          "neutral": 0.8286,
+          "close": 352.27
+        },
+        {
+          "date": "2026-06-03",
+          "compound": -0.95,
+          "positive": 0.0,
+          "negative": 0.1436,
+          "neutral": 0.8564,
+          "close": 355.92
+        },
+        {
+          "date": "2026-06-04",
+          "compound": 0.3167,
+          "positive": 0.0476,
+          "negative": 0.0,
+          "neutral": 0.9524,
+          "close": 358.58
+        },
+        {
+          "date": "2026-06-05",
+          "compound": 0.3167,
+          "positive": 0.0714,
+          "negative": 0.0,
+          "neutral": 0.9286,
+          "close": 351.36
+        },
+        {
+          "date": "2026-06-08",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 353.73
+        }
+      ],
+      "correlation": {
+        "same_day": {
+          "r": -0.1109,
+          "p_value": 0.6417,
+          "r_squared": 0.0123,
+          "significant": false,
+          "strength": "Weak",
+          "direction": "Negative",
+          "interpretation": "Weak negative correlation between sentiment and same-day price change (not statistically significant, p=0.6417)."
+        },
+        "next_day": {
+          "r": -0.2217,
+          "p_value": 0.3474,
+          "r_squared": 0.0492,
+          "significant": false,
+          "strength": "Weak",
+          "direction": "Negative",
+          "interpretation": "Weak negative correlation between sentiment and next-day price change (not statistically significant, p=0.3474)."
+        }
+      },
+      "ml": {
+        "n_samples": 93,
+        "best_model": "Logistic Regression",
+        "lr": {
+          "cv_accuracy": 0.5819,
+          "cv_std": 0.1013,
+          "cv_scores": [
+            0.5789,
+            0.5263,
+            0.5263,
+            0.5,
+            0.7778
+          ],
+          "next_day_pred": "\ud83d\udcc9 Down",
+          "next_day_prob": 65.3
+        },
+        "rf": {
+          "cv_accuracy": 0.4743,
+          "cv_std": 0.118,
+          "cv_scores": [
+            0.5263,
+            0.5263,
+            0.2632,
+            0.6111,
+            0.4444
+          ],
+          "next_day_pred": "\ud83d\udcc9 Down",
+          "next_day_prob": 92.5
+        },
+        "feature_importance": {
+          "compound": 0.0808,
+          "positive": 0.1442,
+          "negative": 0.0941,
+          "neutral": 0.1598,
+          "change_pct": 0.521
+        },
+        "prediction_history": [
+          {
+            "date": "2023-09-28",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-09",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-10",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-13",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-16",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-19",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-20",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-24",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-26",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-27",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-30",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-31",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-06",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-08",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-09",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-10",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-15",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-30",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-04",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-08",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-11",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-12",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-01-03",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-01-23",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-01-24",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-03-21",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-04-24",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-05-10",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-07-15",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-10-24",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          }
+        ]
+      },
+      "recent_articles": [
+        {
+          "title": "Tesla Inc schedules next earnings call for later this month",
+          "date": "2026-06-08",
+          "source": "Barron's",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Tesla Inc schedules next earnings call for later this month",
+          "date": "2026-06-08",
+          "source": "Bloomberg",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Tesla Inc shares surge after blowout quarterly earnings beat",
+          "date": "2026-06-05",
+          "source": "MarketWatch",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Tesla Inc unveils new product line, investors cheer the announcement",
+          "date": "2026-06-05",
+          "source": "Seeking Alpha",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Tesla Inc unveils new product line, investors cheer the announcement",
+          "date": "2026-06-05",
+          "source": "Benzinga",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Tesla Inc files routine regulatory paperwork",
+          "date": "2026-06-04",
+          "source": "Investing.com",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "What to expect from Tesla Inc's next product cycle",
+          "date": "2026-06-04",
+          "source": "Yahoo Finance",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Analysts raise price target on Tesla Inc citing strong demand",
+          "date": "2026-06-04",
+          "source": "Benzinga",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Tesla Inc lawsuit rattles investors, shares fall",
+          "date": "2026-06-03",
+          "source": "Seeking Alpha",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Tesla Inc shares slide after disappointing earnings report",
+          "date": "2026-06-03",
+          "source": "Benzinga",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        }
+      ]
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "company": "Microsoft Corp",
+      "overall_compound": -0.0553,
+      "verdict": "Bearish",
+      "total_articles": 63,
+      "chart_days": 30,
+      "stock_summary": {
+        "latest_close": 658.62,
+        "change": -2.03,
+        "change_pct": -0.31,
+        "high_90d": 725.27,
+        "low_90d": 573.44
+      },
+      "timeline": [
+        {
+          "date": "2026-05-11",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 697.22
+        },
+        {
+          "date": "2026-05-12",
+          "compound": -0.2375,
+          "positive": 0.0,
+          "negative": 0.0357,
+          "neutral": 0.9643,
+          "close": 716.41
+        },
+        {
+          "date": "2026-05-13",
+          "compound": -0.475,
+          "positive": 0.0,
+          "negative": 0.0385,
+          "neutral": 0.9615,
+          "close": 709.71
+        },
+        {
+          "date": "2026-05-14",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 720.14
+        },
+        {
+          "date": "2026-05-15",
+          "compound": 0.475,
+          "positive": 0.0769,
+          "negative": 0.0,
+          "neutral": 0.9231,
+          "close": 712.95
+        },
+        {
+          "date": "2026-05-18",
+          "compound": 0.95,
+          "positive": 0.0774,
+          "negative": 0.0,
+          "neutral": 0.9226,
+          "close": 710.62
+        },
+        {
+          "date": "2026-05-19",
+          "compound": 0.2375,
+          "positive": 0.0333,
+          "negative": 0.0,
+          "neutral": 0.9667,
+          "close": 724.35
+        },
+        {
+          "date": "2026-05-20",
+          "compound": -0.475,
+          "positive": 0.0,
+          "negative": 0.0742,
+          "neutral": 0.9258,
+          "close": 719.98
+        },
+        {
+          "date": "2026-05-21",
+          "compound": 0.6333,
+          "positive": 0.1032,
+          "negative": 0.0,
+          "neutral": 0.8968,
+          "close": 712.55
+        },
+        {
+          "date": "2026-05-22",
+          "compound": -0.475,
+          "positive": 0.0,
+          "negative": 0.0714,
+          "neutral": 0.9286,
+          "close": 709.94
+        },
+        {
+          "date": "2026-05-25",
+          "compound": -0.7389,
+          "positive": 0.0256,
+          "negative": 0.1371,
+          "neutral": 0.8372,
+          "close": 717.24
+        },
+        {
+          "date": "2026-05-26",
+          "compound": 0.0,
+          "positive": 0.0513,
+          "negative": 0.0444,
+          "neutral": 0.9043,
+          "close": 712.36
+        },
+        {
+          "date": "2026-05-27",
+          "compound": 0.7125,
+          "positive": 0.1064,
+          "negative": 0.0,
+          "neutral": 0.8936,
+          "close": 705.95
+        },
+        {
+          "date": "2026-05-28",
+          "compound": 0.95,
+          "positive": 0.0929,
+          "negative": 0.0,
+          "neutral": 0.9071,
+          "close": 708.8
+        },
+        {
+          "date": "2026-05-29",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 712.54
+        },
+        {
+          "date": "2026-06-01",
+          "compound": -0.7389,
+          "positive": 0.0222,
+          "negative": 0.1238,
+          "neutral": 0.854,
+          "close": 701.67
+        },
+        {
+          "date": "2026-06-02",
+          "compound": 0.0,
+          "positive": 0.0256,
+          "negative": 0.0444,
+          "neutral": 0.9299,
+          "close": 692.82
+        },
+        {
+          "date": "2026-06-03",
+          "compound": -0.95,
+          "positive": 0.0,
+          "negative": 0.1624,
+          "neutral": 0.8376,
+          "close": 698.86
+        },
+        {
+          "date": "2026-06-04",
+          "compound": -0.95,
+          "positive": 0.0,
+          "negative": 0.1511,
+          "neutral": 0.8489,
+          "close": 677.32
+        },
+        {
+          "date": "2026-06-05",
+          "compound": -0.475,
+          "positive": 0.0,
+          "negative": 0.0769,
+          "neutral": 0.9231,
+          "close": 660.65
+        },
+        {
+          "date": "2026-06-08",
+          "compound": 0.475,
+          "positive": 0.0785,
+          "negative": 0.0417,
+          "neutral": 0.8798,
+          "close": 658.62
+        }
+      ],
+      "correlation": {
+        "same_day": {
+          "r": 0.1366,
+          "p_value": 0.5657,
+          "r_squared": 0.0187,
+          "significant": false,
+          "strength": "Weak",
+          "direction": "Positive",
+          "interpretation": "Weak positive correlation between sentiment and same-day price change (not statistically significant, p=0.5657)."
+        },
+        "next_day": {
+          "r": 0.4987,
+          "p_value": 0.0252,
+          "r_squared": 0.2487,
+          "significant": true,
+          "strength": "Moderate",
+          "direction": "Positive",
+          "interpretation": "Moderate positive correlation between sentiment and next-day price change (statistically significant, p=0.0252)."
+        }
+      },
+      "ml": {
+        "n_samples": 86,
+        "best_model": "Random Forest",
+        "lr": {
+          "cv_accuracy": 0.5,
+          "cv_std": 0.0872,
+          "cv_scores": [
+            0.5,
+            0.5294,
+            0.4118,
+            0.4118,
+            0.6471
+          ],
+          "next_day_pred": "\ud83d\udcc8 Up",
+          "next_day_prob": 58.8
+        },
+        "rf": {
+          "cv_accuracy": 0.5242,
+          "cv_std": 0.0698,
+          "cv_scores": [
+            0.4444,
+            0.6471,
+            0.5294,
+            0.4706,
+            0.5294
+          ],
+          "next_day_pred": "\ud83d\udcc8 Up",
+          "next_day_prob": 67.0
+        },
+        "feature_importance": {
+          "compound": 0.1081,
+          "positive": 0.109,
+          "negative": 0.1012,
+          "neutral": 0.1712,
+          "change_pct": 0.5105
+        },
+        "prediction_history": [
+          {
+            "date": "2023-09-08",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-12",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-20",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-26",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-09-28",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-29",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-11",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-13",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-23",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-26",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-30",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-02",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-07",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-09",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-20",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-28",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-01",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-08",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-21",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-25",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-28",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-09",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-19",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-23",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-02-27",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-03-11",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-04-18",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-04-29",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-06-14",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-07-12",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          }
+        ]
+      },
+      "recent_articles": [
+        {
+          "title": "Microsoft Corp reports record revenue growth for the quarter",
+          "date": "2026-06-08",
+          "source": "Barron's",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Microsoft Corp buyback program boosts investor confidence",
+          "date": "2026-06-08",
+          "source": "The Motley Fool",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Microsoft Corp beats profit estimates, momentum builds",
+          "date": "2026-06-08",
+          "source": "The Motley Fool",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Microsoft Corp warns of supply chain disruptions ahead",
+          "date": "2026-06-08",
+          "source": "Yahoo Finance",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Institutional investors trim stakes in Microsoft Corp",
+          "date": "2026-06-05",
+          "source": "CNBC",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Microsoft Corp recalls product amid quality concerns",
+          "date": "2026-06-05",
+          "source": "Investing.com",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Downgrade: Microsoft Corp moved to 'Sell' after weak fundamentals",
+          "date": "2026-06-04",
+          "source": "Reuters",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Microsoft Corp faces regulatory scrutiny, stock under pressure",
+          "date": "2026-06-04",
+          "source": "Barron's",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Microsoft Corp shares slide after disappointing earnings report",
+          "date": "2026-06-04",
+          "source": "Investing.com",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Microsoft Corp recalls product amid quality concerns",
+          "date": "2026-06-04",
+          "source": "MarketWatch",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        }
+      ]
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "company": "Alphabet Inc",
+      "overall_compound": 0.0311,
+      "verdict": "Neutral",
+      "total_articles": 61,
+      "chart_days": 30,
+      "stock_summary": {
+        "latest_close": 301.93,
+        "change": 3.3,
+        "change_pct": 1.11,
+        "high_90d": 320.9,
+        "low_90d": 242.74
+      },
+      "timeline": [
+        {
+          "date": "2026-05-11",
+          "compound": -0.6333,
+          "positive": 0.0,
+          "negative": 0.0794,
+          "neutral": 0.9206,
+          "close": 297.57
+        },
+        {
+          "date": "2026-05-12",
+          "compound": -0.7125,
+          "positive": 0.0,
+          "negative": 0.1071,
+          "neutral": 0.8929,
+          "close": 299.06
+        },
+        {
+          "date": "2026-05-13",
+          "compound": -0.19,
+          "positive": 0.0286,
+          "negative": 0.0619,
+          "neutral": 0.9095,
+          "close": 296.39
+        },
+        {
+          "date": "2026-05-14",
+          "compound": 0.19,
+          "positive": 0.0154,
+          "negative": 0.0,
+          "neutral": 0.9846,
+          "close": 303.12
+        },
+        {
+          "date": "2026-05-15",
+          "compound": -0.3167,
+          "positive": 0.0,
+          "negative": 0.0513,
+          "neutral": 0.9487,
+          "close": 302.01
+        },
+        {
+          "date": "2026-05-18",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 300.37
+        },
+        {
+          "date": "2026-05-19",
+          "compound": -0.3167,
+          "positive": 0.0,
+          "negative": 0.0513,
+          "neutral": 0.9487,
+          "close": 299.9
+        },
+        {
+          "date": "2026-05-20",
+          "compound": 0.95,
+          "positive": 0.1408,
+          "negative": 0.0,
+          "neutral": 0.8592,
+          "close": 298.28
+        },
+        {
+          "date": "2026-05-21",
+          "compound": 0.475,
+          "positive": 0.0385,
+          "negative": 0.0,
+          "neutral": 0.9615,
+          "close": 311.85
+        },
+        {
+          "date": "2026-05-22",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 316.71
+        },
+        {
+          "date": "2026-05-25",
+          "compound": 0.7125,
+          "positive": 0.0755,
+          "negative": 0.0,
+          "neutral": 0.9245,
+          "close": 315.71
+        },
+        {
+          "date": "2026-05-26",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 320.36
+        },
+        {
+          "date": "2026-05-27",
+          "compound": -0.3167,
+          "positive": 0.0,
+          "negative": 0.0513,
+          "neutral": 0.9487,
+          "close": 313.73
+        },
+        {
+          "date": "2026-05-28",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 309.77
+        },
+        {
+          "date": "2026-05-29",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 312.22
+        },
+        {
+          "date": "2026-06-01",
+          "compound": 0.0,
+          "positive": 0.0667,
+          "negative": 0.0769,
+          "neutral": 0.8564,
+          "close": 296.79
+        },
+        {
+          "date": "2026-06-02",
+          "compound": -0.3167,
+          "positive": 0.0,
+          "negative": 0.0222,
+          "neutral": 0.9778,
+          "close": 296.08
+        },
+        {
+          "date": "2026-06-03",
+          "compound": -0.6333,
+          "positive": 0.0,
+          "negative": 0.0929,
+          "neutral": 0.9071,
+          "close": 295.23
+        },
+        {
+          "date": "2026-06-04",
+          "compound": 0.6333,
+          "positive": 0.0751,
+          "negative": 0.0,
+          "neutral": 0.9249,
+          "close": 294.14
+        },
+        {
+          "date": "2026-06-05",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 298.63
+        },
+        {
+          "date": "2026-06-08",
+          "compound": 0.95,
+          "positive": 0.1486,
+          "negative": 0.0,
+          "neutral": 0.8514,
+          "close": 301.93
+        }
+      ],
+      "correlation": {
+        "same_day": {
+          "r": 0.1366,
+          "p_value": 0.5659,
+          "r_squared": 0.0186,
+          "significant": false,
+          "strength": "Weak",
+          "direction": "Positive",
+          "interpretation": "Weak positive correlation between sentiment and same-day price change (not statistically significant, p=0.5659)."
+        },
+        "next_day": {
+          "r": 0.5014,
+          "p_value": 0.0243,
+          "r_squared": 0.2514,
+          "significant": true,
+          "strength": "Moderate",
+          "direction": "Positive",
+          "interpretation": "Moderate positive correlation between sentiment and next-day price change (statistically significant, p=0.0243)."
+        }
+      },
+      "ml": {
+        "n_samples": 93,
+        "best_model": "Logistic Regression",
+        "lr": {
+          "cv_accuracy": 0.5573,
+          "cv_std": 0.0813,
+          "cv_scores": [
+            0.6842,
+            0.5789,
+            0.5789,
+            0.5,
+            0.4444
+          ],
+          "next_day_pred": "\ud83d\udcc9 Down",
+          "next_day_prob": 54.8
+        },
+        "rf": {
+          "cv_accuracy": 0.4848,
+          "cv_std": 0.109,
+          "cv_scores": [
+            0.3158,
+            0.4211,
+            0.6316,
+            0.5,
+            0.5556
+          ],
+          "next_day_pred": "\ud83d\udcc8 Up",
+          "next_day_prob": 59.5
+        },
+        "feature_importance": {
+          "compound": 0.0927,
+          "positive": 0.1253,
+          "negative": 0.1062,
+          "neutral": 0.1735,
+          "change_pct": 0.5024
+        },
+        "prediction_history": [
+          {
+            "date": "2023-10-03",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-04",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-06",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-09",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-10",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-11",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-12",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-17",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-19",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-20",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-23",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-25",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-10-30",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-01",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-02",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-03",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-13",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-17",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-27",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-30",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-04",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-14",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-20",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-25",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-12-29",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-19",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-02-26",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-04-04",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-04-05",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-05-21",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          }
+        ]
+      },
+      "recent_articles": [
+        {
+          "title": "Alphabet Inc shares surge after blowout quarterly earnings beat",
+          "date": "2026-06-08",
+          "source": "Yahoo Finance",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Analysts raise price target on Alphabet Inc citing strong demand",
+          "date": "2026-06-08",
+          "source": "CNBC",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Alphabet Inc expands into new markets, growth prospects improve",
+          "date": "2026-06-08",
+          "source": "The Motley Fool",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "What to expect from Alphabet Inc's next product cycle",
+          "date": "2026-06-05",
+          "source": "Investing.com",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Alphabet Inc reports record revenue growth for the quarter",
+          "date": "2026-06-04",
+          "source": "Yahoo Finance",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Alphabet Inc beats profit estimates, momentum builds",
+          "date": "2026-06-04",
+          "source": "Barron's",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Investors await Alphabet Inc's next move amid market uncertainty",
+          "date": "2026-06-04",
+          "source": "Seeking Alpha",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Institutional investors trim stakes in Alphabet Inc",
+          "date": "2026-06-03",
+          "source": "Yahoo Finance",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Analysts cut price target on Alphabet Inc amid weak demand",
+          "date": "2026-06-03",
+          "source": "CNBC",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Alphabet Inc faces regulatory scrutiny, stock under pressure",
+          "date": "2026-06-03",
+          "source": "Reuters",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        }
+      ]
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "company": "Amazon.com Inc",
+      "overall_compound": 0.1847,
+      "verdict": "Bullish",
+      "total_articles": 60,
+      "chart_days": 30,
+      "stock_summary": {
+        "latest_close": 443.31,
+        "change": -1.58,
+        "change_pct": -0.36,
+        "high_90d": 498.04,
+        "low_90d": 398.78
+      },
+      "timeline": [
+        {
+          "date": "2026-05-11",
+          "compound": -0.57,
+          "positive": 0.0,
+          "negative": 0.0783,
+          "neutral": 0.9217,
+          "close": 408.26
+        },
+        {
+          "date": "2026-05-12",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 411.38
+        },
+        {
+          "date": "2026-05-13",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 406.93
+        },
+        {
+          "date": "2026-05-14",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 408.13
+        },
+        {
+          "date": "2026-05-15",
+          "compound": 0.6333,
+          "positive": 0.0782,
+          "negative": 0.0,
+          "neutral": 0.9218,
+          "close": 414.75
+        },
+        {
+          "date": "2026-05-18",
+          "compound": -0.3167,
+          "positive": 0.0222,
+          "negative": 0.0989,
+          "neutral": 0.8789,
+          "close": 420.39
+        },
+        {
+          "date": "2026-05-19",
+          "compound": -0.95,
+          "positive": 0.0,
+          "negative": 0.1381,
+          "neutral": 0.8619,
+          "close": 416.39
+        },
+        {
+          "date": "2026-05-20",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 411.91
+        },
+        {
+          "date": "2026-05-21",
+          "compound": -0.1056,
+          "positive": 0.0208,
+          "negative": 0.0417,
+          "neutral": 0.9375,
+          "close": 413.69
+        },
+        {
+          "date": "2026-05-22",
+          "compound": 0.475,
+          "positive": 0.1024,
+          "negative": 0.0179,
+          "neutral": 0.8798,
+          "close": 408.38
+        },
+        {
+          "date": "2026-05-25",
+          "compound": 0.475,
+          "positive": 0.0588,
+          "negative": 0.0,
+          "neutral": 0.9412,
+          "close": 407.78
+        },
+        {
+          "date": "2026-05-26",
+          "compound": 0.7125,
+          "positive": 0.0653,
+          "negative": 0.0,
+          "neutral": 0.9347,
+          "close": 409.74
+        },
+        {
+          "date": "2026-05-27",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 434.16
+        },
+        {
+          "date": "2026-05-28",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 440.15
+        },
+        {
+          "date": "2026-05-29",
+          "compound": 0.475,
+          "positive": 0.0938,
+          "negative": 0.0,
+          "neutral": 0.9062,
+          "close": 447.39
+        },
+        {
+          "date": "2026-06-02",
+          "compound": 0.95,
+          "positive": 0.1258,
+          "negative": 0.0,
+          "neutral": 0.8742,
+          "close": 436.29
+        },
+        {
+          "date": "2026-06-03",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 445.68
+        },
+        {
+          "date": "2026-06-04",
+          "compound": 0.0,
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "close": 437.66
+        },
+        {
+          "date": "2026-06-05",
+          "compound": -0.3167,
+          "positive": 0.0513,
+          "negative": 0.0889,
+          "neutral": 0.8598,
+          "close": 444.89
+        },
+        {
+          "date": "2026-06-08",
+          "compound": 0.7125,
+          "positive": 0.0728,
+          "negative": 0.0,
+          "neutral": 0.9272,
+          "close": 443.31
+        }
+      ],
+      "correlation": {
+        "same_day": {
+          "r": -0.0976,
+          "p_value": 0.691,
+          "r_squared": 0.0095,
+          "significant": false,
+          "strength": "Weak",
+          "direction": "Negative",
+          "interpretation": "Weak negative correlation between sentiment and same-day price change (not statistically significant, p=0.691)."
+        },
+        "next_day": {
+          "r": 0.4472,
+          "p_value": 0.0549,
+          "r_squared": 0.2,
+          "significant": false,
+          "strength": "Moderate",
+          "direction": "Positive",
+          "interpretation": "Moderate positive correlation between sentiment and next-day price change (not statistically significant, p=0.0549)."
+        }
+      },
+      "ml": {
+        "n_samples": 83,
+        "best_model": "Logistic Regression",
+        "lr": {
+          "cv_accuracy": 0.639,
+          "cv_std": 0.0833,
+          "cv_scores": [
+            0.6471,
+            0.7059,
+            0.5294,
+            0.5625,
+            0.75
+          ],
+          "next_day_pred": "\ud83d\udcc9 Down",
+          "next_day_prob": 53.6
+        },
+        "rf": {
+          "cv_accuracy": 0.5441,
+          "cv_std": 0.0871,
+          "cv_scores": [
+            0.5882,
+            0.4118,
+            0.4706,
+            0.625,
+            0.625
+          ],
+          "next_day_pred": "\ud83d\udcc8 Up",
+          "next_day_prob": 65.0
+        },
+        "feature_importance": {
+          "compound": 0.132,
+          "positive": 0.0936,
+          "negative": 0.1298,
+          "neutral": 0.1824,
+          "change_pct": 0.4622
+        },
+        "prediction_history": [
+          {
+            "date": "2023-09-08",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-11",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-12",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-13",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-14",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-21",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-25",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-09-28",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-04",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-06",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-19",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-20",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-23",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-26",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-30",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-10-31",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-01",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-03",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-13",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-14",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-11-24",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2023-11-27",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-08",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-25",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2023-12-27",
+            "actual": 1,
+            "rf_pred": 0,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-09",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-01-30",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 1
+          },
+          {
+            "date": "2024-02-14",
+            "actual": 0,
+            "rf_pred": 1,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-03-25",
+            "actual": 0,
+            "rf_pred": 0,
+            "lr_pred": 0
+          },
+          {
+            "date": "2024-04-18",
+            "actual": 1,
+            "rf_pred": 1,
+            "lr_pred": 0
+          }
+        ]
+      },
+      "recent_articles": [
+        {
+          "title": "Amazon.com Inc reports record revenue growth for the quarter",
+          "date": "2026-06-08",
+          "source": "Investing.com",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Institutional investors increase stakes in Amazon.com Inc",
+          "date": "2026-06-08",
+          "source": "Reuters",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Amazon.com Inc buyback program boosts investor confidence",
+          "date": "2026-06-08",
+          "source": "CNBC",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Wall Street bullish on Amazon.com Inc as guidance tops expectations",
+          "date": "2026-06-08",
+          "source": "Benzinga",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Wall Street bearish on Amazon.com Inc as guidance falls short",
+          "date": "2026-06-05",
+          "source": "Barron's",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Amazon.com Inc stock rallies on upbeat outlook from management",
+          "date": "2026-06-05",
+          "source": "CNBC",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        },
+        {
+          "title": "Amazon.com Inc shares slide after disappointing earnings report",
+          "date": "2026-06-05",
+          "source": "Benzinga",
+          "compound": -0.95,
+          "sentiment": "Bearish",
+          "url": "#"
+        },
+        {
+          "title": "Investors await Amazon.com Inc's next move amid market uncertainty",
+          "date": "2026-06-04",
+          "source": "CNBC",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Institutional investors trim stakes in Amazon.com Inc",
+          "date": "2026-06-03",
+          "source": "The Motley Fool",
+          "compound": 0.0,
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "title": "Wall Street bullish on Amazon.com Inc as guidance tops expectations",
+          "date": "2026-06-02",
+          "source": "Barron's",
+          "compound": 0.95,
+          "sentiment": "Bullish",
+          "url": "#"
+        }
+      ]
+    }
+  }
+}
